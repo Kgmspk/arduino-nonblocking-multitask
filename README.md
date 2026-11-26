@@ -8,5 +8,5 @@ An embedded systems implementation on the **Arduino Uno R3** that rewrites the m
 
 ```text
 embedded-task02-nonblocking-loop/
-├── project.ino      # Non-blocking Arduino sketch (Timer1 ISR + millis() scheduling)
+├── project_ar_2.ino      # Non-blocking Arduino sketch (Timer1 ISR + millis() scheduling)
 └── README.md        # Architecture overview, wiring guide, and design rationale
